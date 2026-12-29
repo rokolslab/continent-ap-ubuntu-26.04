@@ -1,0 +1,12 @@
+# В репозиторий входят только перечисленные текстовые файлы.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/diagnostics.md
+!/docs/removal.md
+!/scripts/
+!/scripts/install.py
+!/scripts/check.sh
+!/tests/
+!/tests/test_install.py
