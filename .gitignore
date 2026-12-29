@@ -1,10 +1,18 @@
-# В репозиторий входят только перечисленные текстовые файлы.
+# Публикуются только документация, бейджи, скрипты и тесты из этого списка.
 *
 !/.gitignore
 !/README.md
 !/docs/
-!/docs/diagnostics.md
-!/docs/removal.md
+!/docs/compatibility.md
+!/docs/installation.md
+!/docs/automation.md
+!/docs/troubleshooting.md
+!/docs/verification.md
+!/docs/uninstall.md
+!/docs/badges/
+!/docs/badges/ubuntu.svg
+!/docs/badges/architecture.svg
+!/docs/badges/client.svg
 !/scripts/
 !/scripts/install.py
 !/scripts/check.sh
